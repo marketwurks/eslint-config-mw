@@ -8,8 +8,6 @@
     "react.js",
     "react-native.js"
   ],
-  "author": "devteam@marketwurks.com",
-  "license": "ISC",
   "peerDependencies": {
     "eslint": ">=7.0.0",
     "prettier": ">=2.0.0"
@@ -20,21 +18,22 @@
     "eslint-plugin-react-native": "^3.11.0"
   },
   "dependencies": {
-    "@typescript-eslint/eslint-plugin": "^5.37.0",
-    "@typescript-eslint/parser": "^5.37.0",
-    "eslint-config-prettier": "^8.5.0",
+    "@typescript-eslint/eslint-plugin": "^5.57.1",
+    "@typescript-eslint/parser": "^5.57.1",
+    "eslint-config-prettier": "^8.8.0",
     "eslint-plugin-eslint-comments": "^3.2.0",
-    "eslint-plugin-import": "^2.26.0",
+    "eslint-plugin-import": "^2.27.5",
     "eslint-plugin-prettier": "^4.2.1"
   },
   "devDependencies": {
-    "eslint": "^8.23.1",
-    "prettier": "^2.7.1"
+    "eslint": "^8.38.0",
+    "prettier": "^2.8.7"
   },
   "prettier": {
     "bracketSpacing": true,
     "singleQuote": true,
     "trailingComma": "all",
     "arrowParens": "always"
-  }
+  },
+  "license": "ISC"
 }
