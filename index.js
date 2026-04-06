@@ -8,10 +8,7 @@ module.exports = {
     sourceType: 'module',
   },
   plugins: ['eslint-comments', 'import', 'prettier'],
-  extends: [
-    'plugin:@typescript-eslint/recommended',
-    'prettier',
-  ],
+  extends: ['plugin:@typescript-eslint/recommended', 'prettier'],
   settings: {
     'import/extensions': ['.js', '.jsx', '.ts', '.tsx'],
   },
@@ -19,7 +16,6 @@ module.exports = {
     // TypeScript (@typescript-eslint/eslint-plugin)
     '@typescript-eslint/array-type': ['error', { default: 'generic' }],
     '@typescript-eslint/explicit-function-return-type': 'off',
-    '@typescript-eslint/explicit-module-boundary-types': 'off',
     '@typescript-eslint/explicit-member-accessibility': 'off',
     '@typescript-eslint/no-unused-vars': [
       'warn',
@@ -29,19 +25,7 @@ module.exports = {
       },
     ],
     '@typescript-eslint/no-use-before-define': 'off',
-    '@typescript-eslint/prefer-interface': 'off',
     '@typescript-eslint/no-empty-function': 'off',
-    '@typescript-eslint/ban-types': [
-      'error',
-      {
-        types: {
-          Boolean: { message: 'Use boolean instead', fixWith: 'boolean' },
-          Number: { message: 'Use number instead', fixWith: 'number' },
-          String: { message: 'Use string instead', fixWith: 'string' },
-          Symbol: { message: 'Use symbol instead', fixWith: 'symbol' },
-        },
-      },
-    ],
 
     // ESLint (eslint-plugin-eslint-comments)
     'eslint-comments/no-unused-disable': 'warn',
